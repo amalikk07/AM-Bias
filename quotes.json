@@ -2,46 +2,50 @@
  "q": {
   "ndq": {
    "symbol": "^IXIC",
-   "price": 24129.5005,
-   "changePercentage": 2.30519,
-   "change": 543.6982,
-   "dayLow": 23690.5961,
-   "dayHigh": 24149.0869,
-   "previousClose": 23585.8023,
-   "timestamp": 1795802400
+   "price": 24479.2076,
+   "changePercentage": 1.44929,
+   "change": 349.7076,
+   "dayLow": 24238.254,
+   "dayHigh": 24573.59,
+   "previousClose": 24129.5,
+   "timestamp": 1796072405
   },
   "vix": {
    "symbol": "^VIX",
-   "price": 23.81,
-   "changePercentage": -11.15672,
-   "change": -2.99,
-   "dayLow": 23.81,
-   "dayHigh": 27.52,
-   "previousClose": 26.8,
-   "timestamp": 1795803300
+   "price": 21.96,
+   "changePercentage": -7.76984,
+   "change": -1.85,
+   "dayLow": 21.49,
+   "dayHigh": 24.08,
+   "previousClose": 23.81,
+   "timestamp": 1796073301
   },
   "eur": {
    "symbol": "EURUSD",
-   "price": 1.09385,
-   "changePercentage": -0.32817,
-   "change": -0.0036015,
-   "dayLow": 1.09312,
-   "dayHigh": 1.09878,
-   "previousClose": 1.09745,
-   "timestamp": 1795818586
+   "price": 1.08844,
+   "changePercentage": -0.49481,
+   "change": -0.0054125,
+   "dayLow": 1.0884,
+   "dayHigh": 1.08897,
+   "previousClose": 1.09385,
+   "timestamp": 1796082492
   },
   "jpy": {
    "symbol": "USDJPY",
-   "price": 159.515,
-   "changePercentage": 0.1815,
-   "change": 0.289,
-   "dayLow": 159.135,
-   "dayHigh": 159.595,
-   "previousClose": 159.226,
-   "timestamp": 1795816818
+   "price": 159.612,
+   "changePercentage": 0.06080933,
+   "change": 0.097,
+   "dayLow": 159.547,
+   "dayHigh": 159.661,
+   "previousClose": 159.515,
+   "timestamp": 1796082493
   }
  },
  "yld": [
+  {
+   "date": "2026-11-30",
+   "year10": 4.93
+  },
   {
    "date": "2026-11-27",
    "year10": 4.94
@@ -57,12 +61,8 @@
   {
    "date": "2026-11-23",
    "year10": 4.92
-  },
-  {
-   "date": "2026-11-20",
-   "year10": 4.92
   }
  ],
- "yldDay": "2026-11-28",
- "updated": "2026-11-28T02:11:23+00:00"
+ "yldDay": "2026-11-30",
+ "updated": "2026-11-30T23:48:15+00:00"
 }

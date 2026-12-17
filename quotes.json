@@ -2,43 +2,43 @@
  "q": {
   "ndq": {
    "symbol": "^IXIC",
-   "price": 23448.4985,
-   "changePercentage": 1.48041,
-   "change": 342.0705,
-   "dayLow": 23045.117,
-   "dayHigh": 23543.18,
-   "previousClose": 23106.428,
-   "timestamp": 1797454805
+   "price": 24293.006,
+   "changePercentage": 3.60154,
+   "change": 844.508,
+   "dayLow": 23860.512,
+   "dayHigh": 24312.334,
+   "previousClose": 23448.498,
+   "timestamp": 1797526773
   },
   "vix": {
    "symbol": "^VIX",
-   "price": 23.77,
-   "changePercentage": -6.41732,
-   "change": -1.63,
-   "dayLow": 23.23,
-   "dayHigh": 25.36,
-   "previousClose": 25.4,
-   "timestamp": 1797455701
+   "price": 20.82,
+   "changePercentage": -12.4106,
+   "change": -2.95,
+   "dayLow": 20.79,
+   "dayHigh": 22.76,
+   "previousClose": 23.77,
+   "timestamp": 1797526771
   },
   "eur": {
    "symbol": "EURUSD",
-   "price": 1.06786,
-   "changePercentage": 0.10593,
-   "change": 0.00113,
+   "price": 1.07131,
+   "changePercentage": 0.42935,
+   "change": 0.00458,
    "dayLow": 1.06674,
-   "dayHigh": 1.06803,
+   "dayHigh": 1.0723,
    "previousClose": 1.06673,
-   "timestamp": 1797470629
+   "timestamp": 1797526776
   },
   "jpy": {
    "symbol": "USDJPY",
-   "price": 162.04,
-   "changePercentage": -0.06660582,
-   "change": -0.108,
-   "dayLow": 162.01,
+   "price": 161.633,
+   "changePercentage": -0.31761,
+   "change": -0.515,
+   "dayLow": 161.04,
    "dayHigh": 162.25,
    "previousClose": 162.148,
-   "timestamp": 1797470635
+   "timestamp": 1797526777
   }
  },
  "yld": [
@@ -64,5 +64,5 @@
   }
  ],
  "yldDay": "2026-12-17",
- "updated": "2026-12-17T01:23:57+00:00"
+ "updated": "2026-12-17T16:59:38+00:00"
 }

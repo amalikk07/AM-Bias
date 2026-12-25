@@ -22,13 +22,13 @@
   },
   "eur": {
    "symbol": "EURUSD",
-   "price": 1.07158,
-   "changePercentage": 0.37295,
-   "change": 0.00398165,
+   "price": 1.07043,
+   "changePercentage": 0.26551,
+   "change": 0.0028346,
    "dayLow": 1.06724,
    "dayHigh": 1.07176,
    "previousClose": 1.0676,
-   "timestamp": 1798184950
+   "timestamp": 1798236010
   },
   "jpy": {
    "symbol": "USDJPY",
@@ -64,5 +64,5 @@
   }
  ],
  "yldDay": "2026-12-25",
- "updated": "2026-12-25T17:25:44+00:00"
+ "updated": "2026-12-25T22:00:18+00:00"
 }

@@ -22,13 +22,13 @@
   },
   "eur": {
    "symbol": "EURUSD",
-   "price": 1.05519,
-   "changePercentage": -0.43346,
-   "change": -0.00459376,
+   "price": 1.05441,
+   "changePercentage": -0.50695,
+   "change": -0.0053726,
    "dayLow": 1.05366,
    "dayHigh": 1.06109,
    "previousClose": 1.05978,
-   "timestamp": 1798777785
+   "timestamp": 1798842583
   },
   "jpy": {
    "symbol": "USDJPY",
@@ -38,7 +38,7 @@
    "dayLow": 162.55,
    "dayHigh": 162.864,
    "previousClose": 162.75,
-   "timestamp": 1798828453
+   "timestamp": 1798840741
   }
  },
  "yld": [
@@ -63,6 +63,6 @@
    "year10": 5.04
   }
  ],
- "yldDay": "2027-01-01",
- "updated": "2027-01-01T18:38:25+00:00"
+ "yldDay": "2027-01-02",
+ "updated": "2027-01-02T00:08:13+00:00"
 }
